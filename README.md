@@ -1,5 +1,7 @@
 # Dart exercises: week 2 starter
 
+# Dart exercises: week 2 starter
+
 This is the starter code for week 2 of Mobile Application Development. It has two exercises: a bank account (Exercise 1) and a grade book (Exercise 2).
 
 This project needs Dart 3.14.0 or newer. It comes with Flutter 3.50.0 or newer.
@@ -41,4 +43,4 @@ Replace this picture with your own. Run `dart test` and `dart run`, take a scree
 
 ## AI note
 
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
+I asked AI to explain enhanced enums, type promotion, and null-safe getters in Dart.
